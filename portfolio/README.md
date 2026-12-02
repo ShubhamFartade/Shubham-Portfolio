@@ -16,7 +16,7 @@ The site uses CDN links for Bootstrap, Font Awesome, and Google Fonts, so those 
 - **Resume:** the navigation, hero, and About buttons download `assets/Shubham_Fartade_Java_Full_Stack_Resume.pdf`. Keep that filename or update all three `href` values in `index.html` if you rename it.
 - **Project repository links:** search `index.html` for `?tab=repositories` and replace each project card's `href` with the correct repository URL when you have it. The current links open your GitHub repositories page and are explicitly marked as placeholders.
 - **Personal details and content:** edit the text and contact links in `index.html`. The contact form recipient and WhatsApp text are in `js/script.js` and `index.html`, respectively.
-- **Project screenshots:** replace `assets/images/ai-mock-interview.svg` and `assets/images/hospital-management.svg` with screenshots, then update the corresponding image paths in `index.html`.
+- **Project screenshots:** the AI Mock Interview card uses `assets/images/mock-interview-dashboard.png`; the Hospital Management card uses `assets/images/hospital-dashboard.png`.
 - **Colors and styling:** adjust the CSS custom properties at the top of `css/style.css`.
 
 The contact form uses `mailto:` to prepare an email in the visitor's default mail application; it does not send a message through a server. WhatsApp opens a prefilled message for the visitor to review and send.

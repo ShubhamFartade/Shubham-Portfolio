@@ -122,8 +122,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .experience-tags { gap: 6px; }
 .project-card { height: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 15px; background: rgba(16, 23, 39, .8); transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease; }
 .project-card:hover { border-color: rgba(141, 130, 255, .43); box-shadow: 0 22px 45px rgba(0,0,0,.25); transform: translateY(-7px); }
-.project-image-wrap { position: relative; overflow: hidden; background: #11182a; }
-.project-image { display: block; width: 100%; height: auto; aspect-ratio: 16/8.2; object-fit: cover; transition: transform .5s ease; }
+.project-image-wrap { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #11182a; }
+.project-image { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
 .project-card:hover .project-image { transform: scale(1.035); }
 .project-image-wrap::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(16,23,39,.32)); content: ""; pointer-events: none; }
 .project-number { position: absolute; z-index: 1; top: 14px; right: 15px; padding: 5px 9px; border: 1px solid rgba(255,255,255,.18); border-radius: 5px; color: #dbe3f4; background: rgba(7, 11, 20, .6); font-size: 9px; letter-spacing: .1em; }
