@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 492">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#17223b"/><stop offset="1" stop-color="#17152f"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop stop-color="#5ca9ff"/><stop offset="1" stop-color="#bc79f4"/></linearGradient></defs>
+  <rect width="960" height="492" fill="url(#bg)"/>
+  <circle cx="740" cy="60" r="230" fill="#7055d3" opacity=".12"/>
+  <rect x="95" y="66" width="770" height="360" rx="18" fill="#0d1424" stroke="#536184" stroke-opacity=".55"/>
+  <rect x="95" y="66" width="770" height="42" rx="18" fill="#141e32"/><circle cx="122" cy="87" r="5" fill="#fd7e83"/><circle cx="140" cy="87" r="5" fill="#f3c76d"/><circle cx="158" cy="87" r="5" fill="#69d6a5"/>
+  <rect x="125" y="135" width="190" height="260" rx="12" fill="#141e32"/><rect x="146" y="156" width="112" height="11" rx="5" fill="#a9b7d1"/><rect x="146" y="187" width="144" height="30" rx="7" fill="#252349" stroke="#8675ef"/><rect x="146" y="232" width="144" height="30" rx="7" fill="#1b263b"/><rect x="146" y="277" width="144" height="30" rx="7" fill="#1b263b"/><rect x="146" y="322" width="144" height="30" rx="7" fill="#1b263b"/>
+  <rect x="340" y="135" width="490" height="260" rx="12" fill="#111a2c"/><rect x="372" y="164" width="210" height="12" rx="6" fill="#e1e8f5"/><rect x="372" y="190" width="386" height="7" rx="3" fill="#52617b"/><rect x="372" y="207" width="322" height="7" rx="3" fill="#52617b"/><rect x="372" y="244" width="420" height="86" rx="9" fill="#18243a" stroke="#2c3a56"/><rect x="391" y="266" width="250" height="7" rx="3" fill="#8796af"/><rect x="391" y="286" width="360" height="7" rx="3" fill="#64738c"/><rect x="372" y="349" width="130" height="27" rx="7" fill="url(#a)"/>
+  <text x="480" y="467" fill="#b5c3de" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" letter-spacing="3">AI MOCK INTERVIEW · SCREENSHOT PLACEHOLDER</text>
+</svg>
